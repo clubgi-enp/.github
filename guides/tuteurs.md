@@ -9,7 +9,7 @@
 
 1. Ouvrez le dossier de chaque groupe depuis [la page du club](https://github.com/clubgi-enp).
 2. Appuyez sur **Watch**, puis **All Activity**. GitHub vous écrit à chaque rapport et à chaque blocage.
-3. Vérifiez que chaque membre a une tâche dans la table « Qui fait quoi ».
+3. Vérifiez que chaque membre a une tâche dans la table « L'équipe ».
 
 ## 2. Répondre aux rapports
 
@@ -36,6 +36,6 @@ Le travail reste celui du groupe. Un membre absent des rapports pendant une sema
 ## Avant le jury du 9 janvier
 
 - Un inconnu peut essayer le projet en suivant le `README.md`.
-- La table « Qui fait quoi » est complète.
+- La table « L'équipe » est complète.
 - La version à montrer est dans `livrables`.
 - `context.md` dit par où continuer.

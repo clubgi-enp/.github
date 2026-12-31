@@ -9,7 +9,7 @@ Pas besoin de savoir coder ni d'utiliser Git pour commencer.
 
 ## 1. Prendre une tâche
 
-Le groupe remplit la table « Qui fait quoi » dans le `README.md` de son dossier. Chaque membre a une tâche et une date.
+Le groupe remplit la table « L'équipe » dans le `README.md` de son dossier. Chaque membre a une tâche et une date.
 
 ## 2. Déposer son travail
 
