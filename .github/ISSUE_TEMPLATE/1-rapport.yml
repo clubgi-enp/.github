@@ -1,0 +1,91 @@
+name: Rapport de travail
+description: Le canevas officiel du club, à remplir ici au lieu d'envoyer un PDF sur WhatsApp.
+title: "Rapport du "
+labels: ["rapport"]
+body:
+  - type: input
+    id: date
+    attributes:
+      label: Date du rapport
+      description: Au format jour/mois/année.
+      placeholder: 02/01/2027
+    validations:
+      required: true
+  - type: input
+    id: numero
+    attributes:
+      label: Rapport n°
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Dans un projet libre, chaque section fait son propre rapport.
+      options:
+        - MSA
+        - IA & Data
+        - Cybersécurité
+        - Robotique
+        - Toutes les sections (projet libre)
+    validations:
+      required: true
+  - type: textarea
+    id: prevu
+    attributes:
+      label: 1. Ce que nous avions prévu de faire
+    validations:
+      required: true
+  - type: textarea
+    id: fait
+    attributes:
+      label: 2. Ce que nous avons déjà fait
+      description: Deux à trois lignes, avec le nom du fichier déposé quand il y en a un.
+    validations:
+      required: true
+  - type: textarea
+    id: reste
+    attributes:
+      label: 3. Ce qu'il nous reste à faire
+      description: Deux à trois lignes. Tant que le jury n'est pas passé, il reste toujours quelque chose.
+    validations:
+      required: true
+  - type: textarea
+    id: difficultes
+    attributes:
+      label: 4. Les difficultés rencontrées
+      description: Trois à six lignes. Dire ce qui bloque et ce qui a été essayé.
+    validations:
+      required: true
+  - type: textarea
+    id: qui
+    attributes:
+      label: Qui a fait quoi depuis le dernier rapport
+      description: Une ligne par membre, même pour écrire « rien cette fois ». Lecture, recherche, calcul et essais comptent comme du travail.
+      placeholder: |
+        Awa : note de recherche sur le hachage (recherche/hachage.md)
+        Koffi : page d'accueil (travail/index.html)
+        Yao : rien cette fois, examen
+    validations:
+      required: true
+  - type: input
+    id: avancement
+    attributes:
+      label: Avancement global estimé
+      placeholder: "35 %"
+    validations:
+      required: true
+  - type: input
+    id: ia
+    attributes:
+      label: Usage d'un assistant d'intelligence artificielle
+      description: La ligne demandée par la charte. Écrire « aucun » si c'est le cas.
+    validations:
+      required: true
+  - type: input
+    id: rapporteur
+    attributes:
+      label: Nom du rapporteur
+      description: Prénom ou pseudo. Utile quand le rapport part du téléphone d'un autre.
+    validations:
+      required: true

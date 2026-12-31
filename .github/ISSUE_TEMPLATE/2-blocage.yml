@@ -1,0 +1,22 @@
+name: Blocage ou question au tuteur
+description: Pour demander de l'aide sans attendre le prochain rapport.
+title: "Blocage : "
+labels: ["blocage"]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Ce qui bloque
+    validations:
+      required: true
+  - type: textarea
+    id: essais
+    attributes:
+      label: Ce que nous avons déjà essayé
+    validations:
+      required: true
+  - type: textarea
+    id: capture
+    attributes:
+      label: Capture ou photo
+      description: Facultatif. La photo d'un écran ou d'un cahier suffit.
